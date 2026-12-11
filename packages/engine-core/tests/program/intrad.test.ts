@@ -98,6 +98,7 @@ const makeTavernRoom = (organic = 0.75, stainedGlass?: string): InteriorRoomInpu
       surface_y_16: 32,
       center_xz_16: [72, 72],
       facing: 'north',
+      facing_source: 'inherited',
     },
   ],
   seed: 404,
@@ -274,6 +275,7 @@ const testSunShaftsPanesAndPlayableHooks = (): void => {
         surface_y_16: 22,
         center_xz_16: [64, 64],
         facing: 'north',
+        facing_source: 'authored',
       },
     ],
   };
