@@ -184,6 +184,7 @@ const WORLD_ATMOSPHERE_WIRE = {
   sunAzimuthDeg: wireRequired('finite'),
   fogColor: wireRequired('text'),
   fogDensity: wireRequired('finite'),
+  fogHeightFalloff: wireRequired('nonneg'),
   clouds: wireRequired('record'),
   valleyMist: wireOptional('record'),
   alpenglow: wireRequired('finite'),
@@ -207,6 +208,7 @@ export interface WorldAtmosphereWire {
   readonly sunAzimuthDeg: number;
   readonly fogColor: string;
   readonly fogDensity: number;
+  readonly fogHeightFalloff: number;
   readonly clouds: { readonly altitude: number; readonly coverage: number };
   readonly valleyMist?: { readonly altitude: number; readonly density: number };
   /** Sky-dome alpenglow strength. */
