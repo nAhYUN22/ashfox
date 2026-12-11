@@ -12,6 +12,7 @@ import {
   quatAngleDeg,
   rotateVec3ByQuat,
 } from '../../animation/quat';
+import type { WorldPose } from '../../animation/worldPose';
 import type { CompiledModel } from '../../model/compiled';
 import type { AnimationClip } from '../../model/motion';
 import {
@@ -20,7 +21,6 @@ import {
   minSkinYAt,
   resolveBakedJointWorld,
   type MotionGateContext,
-  type WorldPose,
 } from './motionDeathGate';
 import { buildChannelLookup, poseBonesAt, transformObb, type PosedTransform } from './poseObb';
 import type { AuditObb } from './primObb';
