@@ -21,6 +21,7 @@ const THREE_HEADER = [
 /** Host-neutral spec modules inlined verbatim ahead of the Three.js runtime modules. */
 const THREE_SPEC_MODULES: readonly string[] = [
   'atmo.ts',
+  'look.ts',
   'water.ts',
   'wetness.ts',
   'vfx.ts',
